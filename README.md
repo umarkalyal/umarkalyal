@@ -10,69 +10,15 @@
 
 </div>
 
-<img src="assets/whoami.svg" width="100%" alt="$ whoami">
-
-```bash
-umar@archlinux:~$ whoami
-Umar Kalyal
-
-umar@archlinux:~$ cat /etc/os-release
-Arch Linux — btw.
-
-umar@archlinux:~$ cat ~/about.txt
-AI Engineer | Founder & CEO @ Rexar
-Research-minded. Driven by curiosity.
-
-umar@archlinux:~$ cat ~/interests.txt
-Artificial Intelligence
-Machine Learning
-Computer Programming
-Agentic AI & RAG
-
-umar@archlinux:~$ echo $PHILOSOPHY
-Understand the why. Build the how.
-```
+<img src="assets/terminal.svg" width="100%" alt="whoami: Umar Kalyal, AI Engineer, Founder and CEO at Rexar">
 
 <img src="assets/neofetch.svg" width="100%" alt="$ neofetch">
 
-**Operating System**     Arch Linux
-
-**Desktop Environment** KDE Plasma · Wayland
-
-**Editor**               Neovim
-
-**Shell**                Bash
-
-**Focus**                AI Engineering · Machine Learning
-
-**Organization**         [Rexar](https://github.com/rexar1)
+<img src="assets/neofetch-bar.svg" width="100%" alt="Arch Linux, KDE Wayland, Neovim, Bash, AI and ML, Rexar">
 
 <img src="assets/toolbox.svg" width="100%" alt="$ ls ~/toolbox">
 
-**Languages & Programming**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**AI & Machine Learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
-**Backend & Databases**
-
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Developer Environment**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
+<img src="assets/dock.svg" width="100%" alt="My toolbox">
 
 <img src="assets/git.svg" width="100%" alt="$ git status">
 
@@ -88,13 +34,13 @@ Understand the why. Build the how.
 
 <img src="assets/motd.svg" width="100%" alt="$ cat /etc/motd">
 
-<div align="center">
+<img src="assets/torvalds.svg" width="100%" alt="Talk is cheap. Show me the code. Linus Torvalds">
 
-> "Talk is cheap. Show me the code."
+<img src="assets/beyond-title.svg" width="100%" alt="$ cat ~/beyond-code">
 
-**— Linus Torvalds**
+<a href="https://www.chess.com/member/umarkalyal1"><img src="assets/beyond.svg" width="100%" alt="I live in a world where 2+2=5. Chess, football, literature, writing and poetry">
 
-</div>
+</a>
 
 <img src="assets/social.svg" width="100%" alt="$ connect --social">
 
@@ -107,6 +53,7 @@ Understand the why. Build the how.
 <a href="https://www.linkedin.com/in/umarkalyal/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
 <a href="https://www.skool.com/@umar-hasnat-6504"><img src="https://img.shields.io/badge/Skool-FFFFFF?style=flat-square&logoColor=black"/></a>
 <a href="https://substack.com/@umarkalyal"><img src="https://img.shields.io/badge/Substack-FF6719?style=flat-square&logo=substack&logoColor=white"/></a>
+<a href="https://www.chess.com/member/umarkalyal1"><img src="https://img.shields.io/badge/Chess.com-81B64C?style=flat-square&logo=chessdotcom&logoColor=white"/></a>
 <a href="https://github.com/rexar1"><img src="https://img.shields.io/badge/Rexar-181717?style=flat-square&logo=github&logoColor=white"/></a>
 
 </div>
