@@ -88,7 +88,8 @@ Understand the why. Build the how.
 <img height="160" src="https://github-readme-stats.vercel.app/api?username=umarkalyal&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
 <img height="160" src="https://streak-stats.demolab.com?user=umarkalyal&theme=transparent&hide_border=true" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=umarkalyal&theme=github-compact&hide_border=true&area=true" />
+
+<img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=umarkalyal&theme=github-compact&hide_border=true&area=true" />
 
 </div>
 
