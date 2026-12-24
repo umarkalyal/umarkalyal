@@ -1,11 +1,6 @@
-
 <div align="center">
 
-# UMAR KALYAL
-
-### AI Engineer · Founder & CEO @ Rexar
-
-*A Peaceful Rexarian from Rexar.*
+<img src="assets/header.svg" width="100%" alt="UMAR KALYAL. AI Engineer · Founder & CEO @ Rexar. A Peaceful Rexarian from Rexar.">
 
 <br/>
 
@@ -15,9 +10,7 @@
 
 </div>
 
----
-
-### `$ whoami`
+<img src="assets/whoami.svg" width="100%" alt="$ whoami">
 
 ```bash
 umar@archlinux:~$ whoami
@@ -40,7 +33,7 @@ umar@archlinux:~$ echo $PHILOSOPHY
 Understand the why. Build the how.
 ```
 
-### `$ neofetch`
+<img src="assets/neofetch.svg" width="100%" alt="$ neofetch">
 
 **Operating System**     Arch Linux
 
@@ -54,7 +47,7 @@ Understand the why. Build the how.
 
 **Organization**         [Rexar](https://github.com/rexar1)
 
-### `$ ls ~/toolbox`
+<img src="assets/toolbox.svg" width="100%" alt="$ ls ~/toolbox">
 
 **Languages & Programming**
 
@@ -81,7 +74,7 @@ Understand the why. Build the how.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
 
-### `$ git status`
+<img src="assets/git.svg" width="100%" alt="$ git status">
 
 <div align="center">
 
@@ -93,7 +86,7 @@ Understand the why. Build the how.
 
 </div>
 
-### `$ cat /etc/motd`
+<img src="assets/motd.svg" width="100%" alt="$ cat /etc/motd">
 
 <div align="center">
 
@@ -103,9 +96,7 @@ Understand the why. Build the how.
 
 </div>
 
----
-
-### `$ connect --social`
+<img src="assets/social.svg" width="100%" alt="$ connect --social">
 
 <div align="center">
 
@@ -120,8 +111,4 @@ Understand the why. Build the how.
 
 </div>
 
-<div align="center">
-
-<sub>A Peaceful Rexarian from Rexar.</sub>
-
-</div>
+<img src="assets/footer.svg" width="100%" alt="A Peaceful Rexarian from Rexar.">
